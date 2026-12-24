@@ -1,0 +1,3 @@
+# Real student data stays off GitHub
+students/*
+!students/templates/
