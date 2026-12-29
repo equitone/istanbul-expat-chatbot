@@ -10,6 +10,8 @@ Every agent reads this first. "Not decided" means: state your assumption, do not
 - On camera: yes, the presenter speaks to camera, with archive images over the voice
 - Length: 4 to 8 minutes on YouTube, 30 to 90 seconds on TikTok (assumed)
 - Rhythm: one essay a week with two or three shorts from it (assumed)
+- Strong areas (works and thinkers the presenter knows well enough to argue about): not decided
+- Rule: the presenter must command the subject. No episode on a work they have not read or watched.
 - Channel name: not decided
 - YouTube handle: not decided
 - TikTok handle: not decided

@@ -8,6 +8,7 @@ Type `/essay` in Claude Code to start the next episode, or ask for one agent by 
 | essay-researcher | Facts, quotes, sources | research.md |
 | essay-scriptwriter | Spoken script | script.md |
 | essay-critic | Fact and quality check | verdict in chat |
+| essay-coach | Study sheet, practice questions | study.md |
 | essay-director | Filming plan, visuals, rights | shoot.md |
 | essay-editor | Edit or cut plan, captions | edit.md or video |
 | essay-shorts-cutter | TikTok and Shorts | shorts.md |

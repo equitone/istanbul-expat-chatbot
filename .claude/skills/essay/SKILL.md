@@ -10,7 +10,7 @@ Read essay-channel/channel-brief.md first. Each episode lives in essay-channel/e
 2. essay-researcher writes research.md.
 3. essay-scriptwriter writes script.md.
 4. essay-critic reviews. Send serious problems back to the scriptwriter, at most two rounds. STOP: the user approves the script and fills in the [YOU] lines.
-5. essay-director writes shoot.md; essay-shorts-cutter writes shorts.md. These can run together. STOP: the user films.
+5. essay-director writes shoot.md; essay-shorts-cutter writes shorts.md. essay-coach writes study.md. These can run together. STOP: ask the user the coach's three questions, one at a time, then they film.
 6. essay-editor edits the footage or writes edit.md. STOP: the user watches the cut.
 7. essay-publisher writes publish.md. STOP: show the exact account, video, text and time, and publish only after a clear yes to those.
 8. essay-analyst, about a week later.
